@@ -73,3 +73,10 @@ main{min-width:0}
  .logo{font-size:2rem}
  .clist .clist{margin-left:10px;padding-left:8px}
 }
+
+.revival{background:var(--ink);color:#f7f3ea;font-family:Verdana,Arial,sans-serif;font-size:.72rem;letter-spacing:.3px;text-align:center;padding:7px 12px}
+.revival a{color:#f3c9a0;text-decoration:underline}
+.intro{border:2px solid var(--ink);background:#fff8e6;padding:22px 28px;margin-bottom:32px}
+.intro h1{margin:0 0 .6rem;font-size:1.5rem}
+.intro p{margin:.5rem 0}
+.intro .stats{font-family:Verdana,Arial,sans-serif;font-size:.8rem;color:var(--muted);margin-top:1rem}
