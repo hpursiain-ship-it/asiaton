@@ -5,8 +5,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Time
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.mast{border-bottom:3px double var(--ink);padding:28px 0 0;background:var(--card)}
-.logo{display:block;font-size:2.6rem;font-weight:bold;color:var(--ink);letter-spacing:-.5px;line-height:1.1}
+.mast{border-bottom:3px double var(--ink);padding:20px 0 0;background:var(--card)}
+.banner{display:block;margin-bottom:14px}
+.banner img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.logo{display:block;font-size:2rem;font-weight:bold;color:var(--ink);letter-spacing:-.5px;line-height:1.1}
 .logo span{font-weight:normal;font-style:italic}
 .logo:hover{text-decoration:none}
 .tagline{margin:.2rem 0 1rem;color:var(--muted);font-variant:small-caps;letter-spacing:1px}
@@ -70,7 +72,9 @@ main{min-width:0}
  html{font-size:17px}
  .cols{grid-template-columns:1fr;gap:16px}
  .entry{padding:18px}
- .logo{font-size:2rem}
+ .logo{font-size:1.6rem}
+ .mast nav{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+ .mast nav a{margin-right:0}
  .clist .clist{margin-left:10px;padding-left:8px}
 }
 
