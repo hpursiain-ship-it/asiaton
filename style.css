@@ -91,3 +91,4 @@ main{min-width:0}
 .clips a:hover{border-color:var(--ink)}
 .clips img{display:block;width:100%;height:auto;margin-bottom:6px}
 @media (max-width:820px){.clips{grid-template-columns:1fr}}
+.meta .author{color:var(--ink);font-weight:bold}
